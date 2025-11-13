@@ -1,0 +1,180 @@
+﻿@page "/edit"
+@using ElectricVManagement.Repositories.BaoTDQ.Models
+@using ElectricVManagement.Services.BaoTDQ.DTOs
+@using Newtonsoft.Json
+@using System.Text
+@inject HttpClient _httpClient
+@inject NavigationManager NavigationManager
+@inject IHttpContextAccessor HttpContextAccessor
+@rendermode InteractiveServer
+
+<PageTitle>Edit Customer</PageTitle>
+
+<h3>Edit Customer</h3>
+
+@if (customer is null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <EditForm Model="customer" OnValidSubmit="UpdateCustomer" FormName="edit" Enhance>
+        <DataAnnotationsValidator />
+        <ValidationSummary class="text-danger" />
+
+        <div class="form-row">
+            <div class="form-col mb-3">
+                <label class="form-label">Full Name</label>
+                <InputText class="form-control" @bind-Value="customer.FullName" />
+                <ValidationMessage For="() => customer.FullName" />
+            </div>
+
+            <div class="form-col mb-3">
+                <label class="form-label">Phone Number</label>
+                <InputText class="form-control" @bind-Value="customer.PhoneNumber" />
+                <ValidationMessage For="() => customer.PhoneNumber" />
+            </div>
+
+            <div class="form-col mb-3">
+                <label class="form-label">Email</label>
+                <InputText class="form-control" @bind-Value="customer.Email" />
+                <ValidationMessage For="() => customer.Email" />
+            </div>
+
+            <div class="form-col mb-3">
+                <label class="form-label">Address</label>
+                <InputText class="form-control" @bind-Value="customer.Address" />
+                <ValidationMessage For="() => customer.Address" />
+            </div>
+
+            <div class="form-col mb-3">
+                <label class="form-label">Date of Birth</label>
+                <InputDate class="form-control" @bind-Value="customer.DateOfBirth" />
+                <ValidationMessage For="() => customer.DateOfBirth" />
+            </div>
+
+            <div class="form-col mb-3">
+                <label class="form-label">Sales Consultant</label>
+                <select class="form-select" @bind="customer.SalesConsultantId">
+                    @foreach (var sale in sales)
+                    {
+                        <option value="@sale.SalesConsultantId">@sale.FullName</option>
+                    }
+                </select>
+                <ValidationMessage For="() => customer.SalesConsultantId" />
+            </div>
+
+            <div class="form-col mb-3 form-check">
+                <InputCheckbox class="form-check-input" @bind-Value="customer.IsVip" />
+                <label class="form-check-label">Is VIP</label>
+            </div>
+
+            <div class="form-col mb-3">
+                <label class="form-label">Total Spent</label>
+                <InputNumber class="form-control" @bind-Value="customer.TotalSpent" />
+                <ValidationMessage For="() => customer.TotalSpent" />
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Save Changes</button>
+        <a class="btn btn-secondary" href="/customers">Back to List</a>
+    </EditForm>
+}
+
+@code {
+    private CustomersBaoTdq? customer;
+    private List<SalesConsultantBaoTdq> sales = new();
+
+    [SupplyParameterFromQuery]
+    public int CustomerBaoTdqid { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadSalesAsync();
+        await LoadCustomerAsync(); 
+
+    }
+
+    private async Task LoadCustomerAsync()
+    {
+        try
+        {
+            var tokenString = HttpContextAccessor.HttpContext.Request.Cookies["TokenString"];
+            if (!string.IsNullOrEmpty(tokenString))
+            {
+                _httpClient.DefaultRequestHeaders.Authorization =
+                    new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", tokenString);
+            }
+
+            var response = await _httpClient.GetAsync($"/api/customer/{CustomerBaoTdqid}");
+            if (response.IsSuccessStatusCode)
+            {
+                var content = await response.Content.ReadAsStringAsync();
+                var result = JsonConvert.DeserializeObject<ApiResponse<CustomersBaoTdq>>(content);
+                customer = result?.Data;
+
+                if (customer == null)
+                    NavigationManager.NavigateTo("/notfound");
+            }
+            else
+            {
+                NavigationManager.NavigateTo("/notfound");
+            }
+        }
+        catch
+        {
+            NavigationManager.NavigateTo("/notfound");
+        }
+    }
+
+    private async Task LoadSalesAsync()
+    {
+        var tokenString = HttpContextAccessor.HttpContext.Request.Cookies["TokenString"];
+        if (!string.IsNullOrEmpty(tokenString))
+        {
+            _httpClient.DefaultRequestHeaders.Authorization =
+                new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", tokenString);
+        }
+
+        var res = await _httpClient.GetAsync("/api/consultant");
+        if (res.IsSuccessStatusCode)
+        {
+            var content = await res.Content.ReadAsStringAsync();
+            var result = JsonConvert.DeserializeObject<ApiResponse<List<SalesConsultantBaoTdq>>>(content);
+            sales = result?.Data ?? new List<SalesConsultantBaoTdq>();
+        }
+    }
+
+    private async Task UpdateCustomer()
+    {
+        if (customer == null) return;
+
+        // try
+        // {
+        var tokenString = HttpContextAccessor.HttpContext.Request.Cookies["TokenString"];
+        if (!string.IsNullOrEmpty(tokenString))
+        {
+            _httpClient.DefaultRequestHeaders.Authorization =
+                new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", tokenString);
+        }
+
+        var json = JsonConvert.SerializeObject(customer);
+        var content = new StringContent(json, Encoding.UTF8, "application/json");
+
+        var response = await _httpClient.PutAsync("/api/customer", content);
+        if (response.IsSuccessStatusCode)
+        {
+            NavigationManager.NavigateTo("/customers");
+        }
+        else
+        {
+            var resContent = await response.Content.ReadAsStringAsync();
+            Console.WriteLine($"Update failed: {resContent}");
+        }
+        // }
+        // catch (Exception ex)
+        // {
+        //     Console.WriteLine($"Error updating customer: {ex.Message}");
+        // }
+    }
+}

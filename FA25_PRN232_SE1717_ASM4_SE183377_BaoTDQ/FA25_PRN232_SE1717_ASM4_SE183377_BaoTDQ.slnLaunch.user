@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj",
+        "Action": "StartWithoutDebugging",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "ElectricVManagement.ConsoleApp.BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]

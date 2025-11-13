@@ -1,0 +1,6 @@
+@ElectricVManagement.SoapServices.BaoTDQ_HostAddress = http://localhost:5294
+
+GET {{ElectricVManagement.SoapServices.BaoTDQ_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,104 @@
+﻿@page "/details"
+@using ElectricVManagement.Repositories.BaoTDQ.Models
+@using ElectricVManagement.Services.BaoTDQ.DTOs
+@using Newtonsoft.Json
+@using System.Text
+@inject HttpClient _httpClient
+@inject NavigationManager NavigationManager
+@inject IHttpContextAccessor HttpContextAccessor
+
+<PageTitle>Customer Details</PageTitle>
+
+<h3>Customer Details</h3>
+
+@if (customer is null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <div class="card">
+        <div class="card-header">
+            @customer.FullName
+        </div>
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-3">Full Name</dt>
+                <dd class="col-sm-9">@customer.FullName</dd>
+
+                <dt class="col-sm-3">Phone Number</dt>
+                <dd class="col-sm-9">@customer.PhoneNumber</dd>
+
+                <dt class="col-sm-3">Email</dt>
+                <dd class="col-sm-9">@customer.Email</dd>
+
+                <dt class="col-sm-3">Address</dt>
+                <dd class="col-sm-9">@customer.Address</dd>
+
+                <dt class="col-sm-3">Date of Birth</dt>
+                <dd class="col-sm-9">@customer.DateOfBirth?.ToString("MM/dd/yyyy")</dd>
+
+                <dt class="col-sm-3">VIP</dt>
+                <dd class="col-sm-9">@((customer.IsVip) ? "Yes" : "No")</dd>
+
+                <dt class="col-sm-3">Total Spent</dt>
+                <dd class="col-sm-9">@customer.TotalSpent</dd>
+
+                <dt class="col-sm-3">Created At</dt>
+                <dd class="col-sm-9">@customer.CreatedAt?.ToString("MM/dd/yyyy")</dd>
+
+                <dt class="col-sm-3">Updated At</dt>
+                <dd class="col-sm-9">@customer.UpdatedAt?.ToString("MM/dd/yyyy")</dd>
+
+                <dt class="col-sm-3">Sales Consultant</dt>
+                <dd class="col-sm-9">@customer.SalesConsultant?.FullName</dd>
+            </dl>
+
+            <div class="mt-3">
+                <a class="btn btn-primary" href="@($"/edit?customerbaotdqid={customer.CustomerBaoTdqid}")">Edit</a>
+                <a class="btn btn-secondary" href="/customers">Back to List</a>
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    private CustomersBaoTdq? customer;
+
+    [SupplyParameterFromQuery]
+    public int CustomerBaoTdqid { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            var tokenString = HttpContextAccessor.HttpContext.Request.Cookies["TokenString"];
+            if (!string.IsNullOrEmpty(tokenString))
+            {
+                _httpClient.DefaultRequestHeaders.Authorization =
+                    new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", tokenString);
+            }
+
+            var response = await _httpClient.GetAsync($"/api/customer/{CustomerBaoTdqid}");
+            if (response.IsSuccessStatusCode)
+            {
+                var content = await response.Content.ReadAsStringAsync();
+                var result = JsonConvert.DeserializeObject<ApiResponse<CustomersBaoTdq>>(content);
+                customer = result?.Data;
+
+                if (customer is null)
+                {
+                    NavigationManager.NavigateTo("/notfound");
+                }
+            }
+            else
+            {
+                NavigationManager.NavigateTo("/notfound");
+            }
+        }
+        catch
+        {
+            NavigationManager.NavigateTo("/notfound");
+        }
+    }
+}

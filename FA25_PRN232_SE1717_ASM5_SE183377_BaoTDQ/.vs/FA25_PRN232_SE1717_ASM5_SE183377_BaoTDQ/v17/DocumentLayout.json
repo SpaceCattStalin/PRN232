@@ -1,0 +1,513 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1FEECD-68BC-41BE-9F2B-EFBF68128BB6}|ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.ocelotapigateway.baotdq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE1FEECD-68BC-41BE-9F2B-EFBF68128BB6}|ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj|solutionrelative:electricvmanagement.ocelotapigateway.baotdq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1FEECD-68BC-41BE-9F2B-EFBF68128BB6}|ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.ocelotapigateway.baotdq\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE1FEECD-68BC-41BE-9F2B-EFBF68128BB6}|ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj|solutionrelative:electricvmanagement.ocelotapigateway.baotdq\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1FEECD-68BC-41BE-9F2B-EFBF68128BB6}|ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.ocelotapigateway.baotdq\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE1FEECD-68BC-41BE-9F2B-EFBF68128BB6}|ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj|solutionrelative:electricvmanagement.ocelotapigateway.baotdq\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A570D4CD-3E17-4170-9D37-AE8615AF4243}|ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.customersbaotdq.microservices.baotdq\\electricvmanagement.customersbaotdq.microservices.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A570D4CD-3E17-4170-9D37-AE8615AF4243}|ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj|solutionrelative:electricvmanagement.customersbaotdq.microservices.baotdq\\electricvmanagement.customersbaotdq.microservices.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.mauiblazorapp.baotdq\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.mauiblazorapp.baotdq\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A570D4CD-3E17-4170-9D37-AE8615AF4243}|ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.customersbaotdq.microservices.baotdq\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A570D4CD-3E17-4170-9D37-AE8615AF4243}|ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj|solutionrelative:electricvmanagement.customersbaotdq.microservices.baotdq\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.mauiblazorapp.baotdq\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}",
+      "RelativeMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.mauiblazorapp.baotdq\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.mauiblazorapp.baotdq\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.mauiblazorapp.baotdq\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.mauiblazorapp.baotdq\\platforms\\android\\resources\\values\\colors.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.mauiblazorapp.baotdq\\platforms\\android\\resources\\values\\colors.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.mauiblazorapp.baotdq\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.mauiblazorapp.baotdq\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.mauiblazorapp.baotdq\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.mauiblazorapp.baotdq\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.mauiblazorapp.baotdq\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.mauiblazorapp.baotdq\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.mauiblazorapp.baotdq\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.mauiblazorapp.baotdq\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.mauiblazorapp.baotdq\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.mauiblazorapp.baotdq\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FCA3AF-5291-4762-B660-6A368CFFE912}|ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.businessobject.shared.models.baotdq\\customersbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7FCA3AF-5291-4762-B660-6A368CFFE912}|ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ.csproj|solutionrelative:electricvmanagement.businessobject.shared.models.baotdq\\customersbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.Pack.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.mauiblazorapp.baotdq\\electricvmanagement.mauiblazorapp.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{78B42986-F31C-403C-90A4-CC33E57B9810}|ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.mauiblazorapp.baotdq\\electricvmanagement.mauiblazorapp.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA7B9F-E1BB-48B1-95DE-7E617059D71B}|ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.salesconsultantbaotdq.baotdq\\consumer\\customermicroserviceconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CAA7B9F-E1BB-48B1-95DE-7E617059D71B}|ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj|solutionrelative:electricvmanagement.salesconsultantbaotdq.baotdq\\consumer\\customermicroserviceconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA7B9F-E1BB-48B1-95DE-7E617059D71B}|ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.salesconsultantbaotdq.baotdq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CAA7B9F-E1BB-48B1-95DE-7E617059D71B}|ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj|solutionrelative:electricvmanagement.salesconsultantbaotdq.baotdq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A570D4CD-3E17-4170-9D37-AE8615AF4243}|ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.customersbaotdq.microservices.baotdq\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A570D4CD-3E17-4170-9D37-AE8615AF4243}|ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj|solutionrelative:electricvmanagement.customersbaotdq.microservices.baotdq\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA7B9F-E1BB-48B1-95DE-7E617059D71B}|ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.salesconsultantbaotdq.baotdq\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CAA7B9F-E1BB-48B1-95DE-7E617059D71B}|ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj|solutionrelative:electricvmanagement.salesconsultantbaotdq.baotdq\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA7B9F-E1BB-48B1-95DE-7E617059D71B}|ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.salesconsultantbaotdq.baotdq\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5CAA7B9F-E1BB-48B1-95DE-7E617059D71B}|ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj|solutionrelative:electricvmanagement.salesconsultantbaotdq.baotdq\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A570D4CD-3E17-4170-9D37-AE8615AF4243}|ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.customersbaotdq.microservices.baotdq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A570D4CD-3E17-4170-9D37-AE8615AF4243}|ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj|solutionrelative:electricvmanagement.customersbaotdq.microservices.baotdq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A570D4CD-3E17-4170-9D37-AE8615AF4243}|ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.customersbaotdq.microservices.baotdq\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A570D4CD-3E17-4170-9D37-AE8615AF4243}|ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj|solutionrelative:electricvmanagement.customersbaotdq.microservices.baotdq\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CAA7B9F-E1BB-48B1-95DE-7E617059D71B}|ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.salesconsultantbaotdq.baotdq\\electricvmanagement.salesconsultantbaotdq.microservices.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5CAA7B9F-E1BB-48B1-95DE-7E617059D71B}|ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj|solutionrelative:electricvmanagement.salesconsultantbaotdq.baotdq\\electricvmanagement.salesconsultantbaotdq.microservices.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1FEECD-68BC-41BE-9F2B-EFBF68128BB6}|ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.ocelotapigateway.baotdq\\electricvmanagement.ocelotapigateway.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AE1FEECD-68BC-41BE-9F2B-EFBF68128BB6}|ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj|solutionrelative:electricvmanagement.ocelotapigateway.baotdq\\electricvmanagement.ocelotapigateway.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE1FEECD-68BC-41BE-9F2B-EFBF68128BB6}|ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.ocelotapigateway.baotdq\\electricvmanagement.ocelotapigateway.baotdq.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{AE1FEECD-68BC-41BE-9F2B-EFBF68128BB6}|ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj|solutionrelative:electricvmanagement.ocelotapigateway.baotdq\\electricvmanagement.ocelotapigateway.baotdq.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FCA3AF-5291-4762-B660-6A368CFFE912}|ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.businessobject.shared.models.baotdq\\salesconsultantbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7FCA3AF-5291-4762-B660-6A368CFFE912}|ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ.csproj|solutionrelative:electricvmanagement.businessobject.shared.models.baotdq\\salesconsultantbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FCA3AF-5291-4762-B660-6A368CFFE912}|ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm5_se183377_baotdq\\electricvmanagement.businessobject.shared.models.baotdq\\electricvmanagement.businessobject.shared.models.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C7FCA3AF-5291-4762-B660-6A368CFFE912}|ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ.csproj|solutionrelative:electricvmanagement.businessobject.shared.models.baotdq\\electricvmanagement.businessobject.shared.models.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 264,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwKIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T08:56:46.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\App.xaml",
+              "RelativeDocumentMoniker": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\App.xaml",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\App.xaml",
+              "RelativeToolTip": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-31T10:29:08.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ElectricVManagement.OcelotAPIGateway.BaoTDQ\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ElectricVManagement.OcelotAPIGateway.BaoTDQ\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-31T08:23:53.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ\\appsettings.json",
+              "RelativeDocumentMoniker": "ElectricVManagement.OcelotAPIGateway.BaoTDQ\\appsettings.json",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ\\appsettings.json",
+              "RelativeToolTip": "ElectricVManagement.OcelotAPIGateway.BaoTDQ\\appsettings.json",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T09:04:17.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ\\Program.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.OcelotAPIGateway.BaoTDQ\\Program.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ\\Program.cs",
+              "RelativeToolTip": "ElectricVManagement.OcelotAPIGateway.BaoTDQ\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:23:24.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\MainPage.xaml",
+              "RelativeDocumentMoniker": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\MainPage.xaml",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\MainPage.xaml",
+              "RelativeToolTip": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-31T10:29:07.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\AndroidManifest.xml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-10-31T10:31:49.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T09:18:18.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "colors.xml",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\Resources\\values\\colors.xml",
+              "RelativeDocumentMoniker": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\Resources\\values\\colors.xml",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\Resources\\values\\colors.xml",
+              "RelativeToolTip": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\Resources\\values\\colors.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-10-31T10:32:10.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj",
+              "RelativeDocumentMoniker": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj",
+              "RelativeToolTip": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-28T09:02:22.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\MainActivity.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\MainActivity.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\MainActivity.cs",
+              "RelativeToolTip": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Platforms\\Android\\MainActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:32:13.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Components\\Routes.razor",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Components\\Routes.razor",
+              "RelativeToolTip": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T10:29:00.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-31T10:28:32.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\MauiProgram.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\MauiProgram.cs",
+              "RelativeToolTip": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:15:18.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomersBaoTdq.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\CustomersBaoTdq.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\CustomersBaoTdq.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\CustomersBaoTdq.cs",
+              "RelativeToolTip": "ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\CustomersBaoTdq.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:00:00.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Microsoft.NET.Sdk.StaticWebAssets.Pack.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.Pack.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.Pack.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.Pack.targets",
+              "RelativeToolTip": "..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.Pack.targets",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAAAKYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-10-31T09:38:31.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj",
+              "RelativeDocumentMoniker": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj",
+              "RelativeToolTip": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAhwBsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-31T09:34:23.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAiwD0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:07:15.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CustomerMicroserviceConsumer.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Consumer\\CustomerMicroserviceConsumer.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Consumer\\CustomerMicroserviceConsumer.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Consumer\\CustomerMicroserviceConsumer.cs",
+              "RelativeToolTip": "ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Consumer\\CustomerMicroserviceConsumer.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:33:43.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Program.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Program.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Program.cs",
+              "RelativeToolTip": "ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:25:58.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T09:20:05.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SalesController.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Controllers\\SalesController.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Controllers\\SalesController.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Controllers\\SalesController.cs",
+              "RelativeToolTip": "ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\Controllers\\SalesController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:26:19.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Program.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Program.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Program.cs",
+              "RelativeToolTip": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:25:00.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\appsettings.json",
+              "RelativeDocumentMoniker": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\appsettings.json",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\appsettings.json",
+              "RelativeToolTip": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-31T07:49:12.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj",
+              "RelativeDocumentMoniker": "ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj",
+              "RelativeToolTip": "ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-28T09:01:28.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj",
+              "RelativeDocumentMoniker": "ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj",
+              "RelativeToolTip": "ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-28T09:01:26.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ElectricVManagement.OcelotAPIGateway.BaoTDQ.http",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.http",
+              "RelativeDocumentMoniker": "ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.http",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.http",
+              "RelativeToolTip": "ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-28T09:20:13.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SalesConsultantBaoTdq.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\SalesConsultantBaoTdq.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\SalesConsultantBaoTdq.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\SalesConsultantBaoTdq.cs",
+              "RelativeToolTip": "ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\SalesConsultantBaoTdq.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T08:59:59.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ.csproj",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ.csproj",
+              "RelativeDocumentMoniker": "ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ.csproj",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM5_SE183377_BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ.csproj",
+              "RelativeToolTip": "ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ\\ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-28T09:00:25.16Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

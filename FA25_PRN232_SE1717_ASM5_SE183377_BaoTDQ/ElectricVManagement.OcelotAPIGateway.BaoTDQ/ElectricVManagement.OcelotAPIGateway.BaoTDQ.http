@@ -1,0 +1,6 @@
+@ElectricVManagement.OcelotAPIGateway.BaoTDQ_HostAddress = http://localhost:5266
+
+GET {{ElectricVManagement.OcelotAPIGateway.BaoTDQ_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

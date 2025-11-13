@@ -1,0 +1,6 @@
+@ElectricVManagement.WebAPI.BaoTDQ_HostAddress = http://localhost:5029
+
+GET {{ElectricVManagement.WebAPI.BaoTDQ_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

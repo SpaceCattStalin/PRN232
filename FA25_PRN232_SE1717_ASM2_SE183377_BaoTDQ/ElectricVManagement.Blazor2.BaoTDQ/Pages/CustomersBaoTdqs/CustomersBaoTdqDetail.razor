@@ -1,0 +1,265 @@
+﻿@page "/CustomersBaoTdq/CustomersBaoTdqDetail/{CustomerBaoTdqId:int}"
+@using ElectricVManagement.Blazor2.BaoTDQ.GraphQLClients
+@using ElectricVManagement.Blazor2.BaoTDQ.Models
+@using ElectricVManagement.Repositories.BaoTDQ.Models.ModelsExtensions
+@inject GraphQLConsumer _client
+@inject ILogger<CustomersBaoTdqDetail> Logger
+@inject NavigationManager NavManager
+
+@if (showSuccessMessage)
+{
+    <div class="alert alert-success mt-3" role="alert">
+        @successMessage
+    </div>
+}
+<div class="container-fluid py-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3>Customer Details</h3>
+        <div>
+            <button class="btn btn-outline-secondary" @onclick="GoBackToList">
+                <i class="bi bi-arrow-left-circle me-1"></i> Back to List
+            </button>
+            @if (customer != null)
+            {
+                <button class="btn btn-primary ms-2" @onclick="GoToEdit">
+                    <i class="bi bi-pencil-square me-1"></i> Edit Customer
+                </button>
+            }
+            <button class="btn btn-danger mx-lg-2" @onclick="HandleDelete">
+                <i class="bi bi-arrow-left-circle me-1"></i> Delete
+            </button>
+        </div>
+    </div>
+
+    @if (isLoading)
+    {
+        <div class="text-center py-5">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <div class="mt-2 text-primary fw-bold">Fetching customer data...</div>
+        </div>
+    }
+    else if (customer == null)
+    {
+        <div class="alert alert-danger text-center shadow-sm" role="alert">
+            <h4 class="alert-heading"><i class="bi bi-x-octagon-fill me-2"></i>Customer Not Found</h4>
+            <p>The customer with ID <strong>@CustomerBaoTdqId</strong> could not be loaded or does not exist.</p>
+        </div>
+    }
+    else
+    {
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-gradient bg-info text-white py-3">
+                <h4 class="mb-0">
+                    <i class="bi bi-person-fill me-2"></i>@customer.FullName
+                </h4>
+            </div>
+            <div class="card-body p-5">
+                <div class="row g-4">
+                    <!-- Contact Information Column -->
+                    <div class="col-lg-6">
+                        <div class="detail-group">
+                            <h5 class="fw-bold mb-3 text-primary">Contact Information</h5>
+
+                            <div class="mb-3">
+                                <label class="form-label">Customer ID</label>
+                                <input class="form-control" value="@customer.CustomerBaoTdqid.ToString()" readonly />
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Customer Name</label>
+                                <input class="form-control" value="@customer.FullName" readonly />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Phone Number</label>
+                                <input class="form-control" value="@customer.PhoneNumber" readonly />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Email Address</label>
+                                <input class="form-control" value="@customer.Email" readonly />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Physical Address</label>
+                                <input class="form-control" value="@customer.Address" readonly />
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sales & Status Column -->
+                    <div class="col-lg-6">
+                        <div class="detail-group">
+                            <h5 class="fw-bold mb-3 text-success">Sales & Status</h5>
+
+                            <div class="mb-3">
+                                <label class="form-label">Date of Birth</label>
+                                @* <input class="form-control" value="@FormatDateOfBirth(customer.DateOfBirth)" readonly /> *@
+                                <input class="form-control" value="@customer.DateOfBirth" readonly />
+
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">VIP Status</label>
+                                <input class="form-control" value="@(customer.IsVip ? "Yes" : "No")" readonly />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Total Spent</label>
+                                <input class="form-control" value="@($"{customer.TotalSpent:N0}₫")" readonly />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Sales Consultant</label>
+                                <input class="form-control" value="@(customer.SalesConsultant?.FullName ?? "N/A")" readonly />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Created At</label>
+                        <input class="form-control" value="@FormatTimestamp(customer.CreatedAt)" readonly />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Last Updated</label>
+                        <input class="form-control" value="@FormatTimestamp(customer.UpdatedAt)" readonly />
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@code {
+    [Parameter]
+    public int CustomerBaoTdqId { get; set; }
+
+    private CustomersBaoTdq customer;
+    private bool isLoading = true;
+    private const string ListRoute = "/CustomersBaoTdq/CustomersBaoTdqList";
+    private const string FormRoute = "/CustomersBaoTdq/CustomersBaoTdqForm";
+    private bool showSuccessMessage = false;
+    private string successMessage = "Customer saved successfully! Redirecting...";
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (!await _authService.IsLoggedIn())
+        {
+            _navigationManager.NavigateTo("/login", true);
+            return;
+        }
+        try
+        {
+            bool hasPermission = await _authService.HasPermission(Permissions.Permissions.CustomerViewDetail);
+            if (!hasPermission)
+            {
+                _navigationManager.NavigateTo("/denied");
+            }
+
+            customer = await _client.GetCustomer(CustomerBaoTdqId);
+            Logger.LogInformation("Successfully loaded customer ID: {id}", CustomerBaoTdqId);
+        }
+        catch (Exception ex)
+        {
+            Logger.LogError(ex, "Failed to load customer ID: {id}", CustomerBaoTdqId);
+            customer = null; 
+        }
+        finally
+        {
+            isLoading = false;
+        }
+    }
+    private async Task HandleDelete()
+    {
+        bool hasPermission = await _authService.HasPermission(Permissions.Permissions.CustomerDelete);
+        if (!hasPermission)
+        {
+            _navigationManager.NavigateTo("/denied");
+        }
+
+        if (customer == null)
+        {
+            Logger.LogWarning("Cannot delete because customer is null.");
+            successMessage = "Cannot delete: customer not loaded.";
+            showSuccessMessage = true;
+            await Task.Delay(2000);
+            showSuccessMessage = false;
+            return;
+        }
+
+        try
+        {
+
+
+            var confirm = await _jSRuntime.InvokeAsync<bool>("confirm", string.Format("Do you want to delete this item {0}?", customer.FullName));
+
+            if(confirm)
+            {
+                bool result = await _client.DeleteCustomer(customer.CustomerBaoTdqid);
+
+                if (result)
+                {
+                    successMessage = $"Customer deleted successfully! Redirecting...";
+                    showSuccessMessage = true;
+                    await Task.Delay(1500);
+                    GoBackToList();
+                }
+                else
+                {
+                    successMessage = $"Failed to delete customer. The server returned an unexpected result.";
+                    showSuccessMessage = true;
+                    await Task.Delay(5000);
+                    showSuccessMessage = false;
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            Logger.LogError(ex, "Error during delete operation for customer ID {Id}.", customer?.CustomerBaoTdqid);
+            successMessage = $"An error occurred: {ex.Message}";
+            showSuccessMessage = true;
+            await Task.Delay(3000);
+            showSuccessMessage = false;
+        }
+    }
+
+
+    private void GoBackToList()
+    {
+        NavManager.NavigateTo(ListRoute);
+    }
+
+    private void GoToEdit()
+    {
+        NavManager.NavigateTo($"{FormRoute}/{CustomerBaoTdqId}");
+    }
+
+    private string FormatTimestamp(int? unixTimeSeconds)
+    {
+        if (!unixTimeSeconds.HasValue)
+        {
+            return string.Empty;
+        }
+
+        var dateTimeOffset = DateTimeOffset.FromUnixTimeSeconds(unixTimeSeconds.Value);
+        return dateTimeOffset.LocalDateTime.ToString("MM/dd/yyyy HH:mm");
+    }
+
+    private string FormatDateOfBirth(int? daysSince1900)
+    {
+        if (!daysSince1900.HasValue)
+        {
+            return string.Empty; 
+        }
+
+        DateTime baseDate = new DateTime(1900, 1, 1);
+
+        DateTime dateOfBirth = baseDate.AddDays(daysSince1900.Value);
+
+        return dateOfBirth.ToString("MM/dd/yyyy");
+    }
+}

@@ -1,0 +1,156 @@
+﻿@page "/create"
+@using ElectricVManagement.Services.BaoTDQ.DTOs
+@using Microsoft.EntityFrameworkCore
+@using ElectricVManagement.Repositories.BaoTDQ.Models
+@using Newtonsoft.Json
+@using System.Text
+@inject NavigationManager NavigationManager
+@inject HttpClient _httpClient
+@inject IHttpContextAccessor HttpContextAccessor
+
+<PageTitle>Create</PageTitle>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card customer-card">
+            <div class="card-header">
+                Create Customer
+            </div>
+            <div class="card-body">
+                <EditForm method="post" Model="CustomersBaoTdq" OnValidSubmit="AddCustomersBaoTdq" FormName="create" Enhance>
+                    <DataAnnotationsValidator />
+                    <ValidationSummary class="text-danger" />
+
+                    <!-- Form fields -->
+                    <div class="form-row">
+                        <div class="form-col mb-3">
+                            <label class="form-label">Full Name</label>
+                            <InputText id="fullname" @bind-Value="CustomersBaoTdq.FullName" class="form-control" />
+                            <ValidationMessage For="() => CustomersBaoTdq.FullName" class="text-danger" />
+                        </div>
+
+                        <div class="form-col mb-3">
+                            <label class="form-label">Phone Number</label>
+                            <InputText id="phonenumber" @bind-Value="CustomersBaoTdq.PhoneNumber" class="form-control" />
+                            <ValidationMessage For="() => CustomersBaoTdq.PhoneNumber" class="text-danger" />
+                        </div>
+
+                        <div class="form-col mb-3">
+                            <label class="form-label">Email</label>
+                            <InputText id="email" @bind-Value="CustomersBaoTdq.Email" class="form-control" />
+                            <ValidationMessage For="() => CustomersBaoTdq.Email" class="text-danger" />
+                        </div>
+
+                        <div class="form-col mb-3">
+                            <label class="form-label">Address</label>
+                            <InputText id="address" @bind-Value="CustomersBaoTdq.Address" class="form-control" />
+                            <ValidationMessage For="() => CustomersBaoTdq.Address" class="text-danger" />
+                        </div>
+
+                        <div class="form-col mb-3">
+                            <label class="form-label">Date of Birth</label>
+                            <InputDate id="dateofbirth" @bind-Value="CustomersBaoTdq.DateOfBirth" class="form-control" />
+                            <ValidationMessage For="() => CustomersBaoTdq.DateOfBirth" class="text-danger" />
+                        </div>
+
+                        <div class="form-col mb-3">
+                            <label class="form-label">Sales Consultant</label>
+                            <InputSelect class="form-select" @bind-value="CustomersBaoTdq.SalesConsultantId">
+                                <option value="">-- Select Sales --</option>
+                                @foreach (var sale in sales)
+                                {
+                                    <option value="@sale.SalesConsultantId">@sale.FullName</option>
+                                }
+                            </InputSelect>
+                            <ValidationMessage For="() => CustomersBaoTdq.SalesConsultantId" class="text-danger" />
+                        </div>
+
+                        <div class="form-col mb-3 form-check">
+                            <InputCheckbox id="isvip" @bind-Value="CustomersBaoTdq.IsVip" class="form-check-input" />
+                            <label class="form-check-label" for="isvip">Is VIP</label>
+                            <ValidationMessage For="() => CustomersBaoTdq.IsVip" class="text-danger" />
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Create</button>
+                    <a href="/customers" class="btn btn-outline-secondary mt-2">Back to List</a>
+                </EditForm>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    [SupplyParameterFromForm]
+    private CustomersBaoTdq CustomersBaoTdq { get; set; } = new();
+    private List<SalesConsultantBaoTdq> sales = new();
+    private string? SuccessMessage { get; set; }
+    private string? ErrorMessage { get; set; }
+
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadSalesAsync();
+    }
+
+    private async Task AddCustomersBaoTdq()
+    {
+        //try
+        //{
+        var tokenString = HttpContextAccessor.HttpContext.Request.Cookies["TokenString"];
+        if (!string.IsNullOrEmpty(tokenString))
+        {
+            _httpClient.DefaultRequestHeaders.Authorization =
+              new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", tokenString);
+        }
+
+        var json = JsonConvert.SerializeObject(CustomersBaoTdq);
+        var content = new StringContent(json, Encoding.UTF8, "application/json");
+
+        using var res = await _httpClient.PostAsync("/api/customer", content);
+        var resContent = await res.Content.ReadAsStringAsync();
+        var result = JsonConvert.DeserializeObject<ApiResponse<int>>(resContent);
+
+        if (res.IsSuccessStatusCode && result != null && result.Success)
+        {
+            SuccessMessage = result.Message ?? "Customer created successfully!";
+            ErrorMessage = null;
+
+            NavigationManager.NavigateTo("/customers");
+        }
+        else
+        {
+            ErrorMessage = result?.Message ?? "Failed to create customer.";
+            SuccessMessage = null;
+        }
+        // }
+        // catch (Exception ex)
+        // {
+        //     ErrorMessage = $"Error: {ex.Message}";
+        //     SuccessMessage = null;
+        // }
+    }
+
+
+    private async Task LoadSalesAsync()
+    {
+        var tokenString = HttpContextAccessor.HttpContext.Request.Cookies["TokenString"];
+        if (!string.IsNullOrEmpty(tokenString))
+        {
+            _httpClient.DefaultRequestHeaders.Authorization =
+                new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", tokenString);
+        }
+        using var res = await _httpClient.GetAsync("/api/consultant");
+        if (res.IsSuccessStatusCode)
+        {
+            var content = await res.Content.ReadAsStringAsync();
+            var result = JsonConvert.DeserializeObject<ApiResponse<List<SalesConsultantBaoTdq>>>(content);
+            sales = result.Data;
+        }
+    }
+
+    private void OnSalesChanged(ChangeEventArgs e)
+    {
+        CustomersBaoTdq.SalesConsultantId = int.Parse(e.Value.ToString());
+    }
+
+}

@@ -1,0 +1,12 @@
+﻿namespace ElectricVManagement.MauiBlazorApp.BaoTDQ
+{
+    public partial class App : Application
+    {
+        public App()
+        {
+            InitializeComponent();
+
+            MainPage = new MainPage();
+        }
+    }
+}

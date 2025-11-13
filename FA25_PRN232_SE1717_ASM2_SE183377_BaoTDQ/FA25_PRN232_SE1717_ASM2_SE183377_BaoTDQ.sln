@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElectricVManagement.Repositories.BaoTDQ", "ElectricVManagement.Repositories.BaoTDQ\ElectricVManagement.Repositories.BaoTDQ.csproj", "{4E1A7740-50B4-73E3-A9FE-666EAA58E343}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElectricVManagement.Services.BaoTDQ", "ElectricVManagement.Services.BaoTDQ\ElectricVManagement.Services.BaoTDQ.csproj", "{DDB725F0-AC12-1A4A-0BE0-054A311DB5C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElectricVManagement.Blazor.BaoTDQ", "ElectricVManagement.Blazor.BaoTDQ\ElectricVManagement.Blazor.BaoTDQ.csproj", "{87A218EA-C900-4705-B14D-0F0528DD3EA8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElectricVManagement.GraphQLWebAPI.BaoTDQ", "ElectricVManagement.GraphQLWebAPI.BaoTDQ\ElectricVManagement.GraphQLWebAPI.BaoTDQ.csproj", "{E7047755-8EC6-4DAC-9DB6-5EB56DE7F7D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElectricVManagement.Blazor2.BaoTDQ", "ElectricVManagement.Blazor2.BaoTDQ\ElectricVManagement.Blazor2.BaoTDQ.csproj", "{8E485808-B351-4BBA-89E3-BCA3E0000125}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E1A7740-50B4-73E3-A9FE-666EAA58E343}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E1A7740-50B4-73E3-A9FE-666EAA58E343}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E1A7740-50B4-73E3-A9FE-666EAA58E343}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E1A7740-50B4-73E3-A9FE-666EAA58E343}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DDB725F0-AC12-1A4A-0BE0-054A311DB5C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDB725F0-AC12-1A4A-0BE0-054A311DB5C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDB725F0-AC12-1A4A-0BE0-054A311DB5C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDB725F0-AC12-1A4A-0BE0-054A311DB5C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87A218EA-C900-4705-B14D-0F0528DD3EA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87A218EA-C900-4705-B14D-0F0528DD3EA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87A218EA-C900-4705-B14D-0F0528DD3EA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87A218EA-C900-4705-B14D-0F0528DD3EA8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E7047755-8EC6-4DAC-9DB6-5EB56DE7F7D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7047755-8EC6-4DAC-9DB6-5EB56DE7F7D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7047755-8EC6-4DAC-9DB6-5EB56DE7F7D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7047755-8EC6-4DAC-9DB6-5EB56DE7F7D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E485808-B351-4BBA-89E3-BCA3E0000125}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E485808-B351-4BBA-89E3-BCA3E0000125}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E485808-B351-4BBA-89E3-BCA3E0000125}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E485808-B351-4BBA-89E3-BCA3E0000125}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {092DEF91-4C28-4110-88A6-492BAC9206EB}
+	EndGlobalSection
+EndGlobal

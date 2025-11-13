@@ -1,0 +1,71 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "ElectricVManagement.ConsoleApp.BaoTDQ.Protos";
+
+service CustomersBaoTdqGRPC {
+	rpc GetAllAsync(EmptyRequest) returns (CustomersBaoTdqList);
+    rpc GetByIdAsync(CustomerBaoTdqGrpcIdRequest) returns (CustomersBaoTdqGrpc);
+
+    rpc CreateAsync(CustomersBaoTdqGrpcCreateRequest) returns (MutationRelay);
+    rpc UpdateAsync(CustomersBaoTdqGrpcUpdateRequest) returns (MutationRelay);
+    rpc DeleteAsync(CustomerBaoTdqGrpcIdRequest) returns(MutationRelay);
+}
+
+message EmptyRequest {}
+
+message CustomersBaoTdqList {
+	repeated CustomersBaoTdqGrpc Items = 1;
+}
+
+message CustomersBaoTdqGrpc {
+    int32 customerBaoTdqid = 1;
+    string fullName = 2;
+    string phoneNumber = 3;
+    string email = 4;
+    string address = 5;
+    int32 dateOfBirth = 6;
+    bool isVip = 7;
+    double totalSpent = 8;
+    int32 createdAt = 9;
+    int32 updatedAt = 10;
+    int32 salesConsultantId = 11;
+    SalesConsultantBaoTdq salesConsultant = 12;
+}
+
+message SalesConsultantBaoTdq {
+    int32 salesConsultantId = 1;
+    string fullname = 2;
+}
+
+
+message CustomerBaoTdqGrpcIdRequest {
+    int32 id = 1;
+}
+
+message CustomersBaoTdqGrpcCreateRequest {
+    string fullName = 1;
+    string phoneNumber = 2;
+    string email = 3;
+    string address = 4;
+    int32 dateOfBirth = 5;
+    bool isVip = 6;
+    int32 salesConsultantId = 7;
+}
+
+message CustomersBaoTdqGrpcUpdateRequest {
+    int32 customerBaoTDQid = 1;
+    string fullName = 2;
+    string phoneNumber = 3;
+    string email = 4;
+    string address = 5;
+    int32 dateOfBirth = 6;
+    bool isVip = 7;
+    double totalSpent = 8;
+    int32 salesConsultantId = 9;
+}
+
+
+message MutationRelay {
+    int32 result = 1;
+    string message = 2;
+} 

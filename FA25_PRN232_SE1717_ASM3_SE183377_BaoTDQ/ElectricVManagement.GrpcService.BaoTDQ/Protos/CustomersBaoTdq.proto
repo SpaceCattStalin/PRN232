@@ -1,0 +1,94 @@
+syntax = "proto3";
+import "google/protobuf/wrappers.proto";
+
+option csharp_namespace = "ElectricVManagement.GrpcService.BaoTDQ.Protos";
+
+service CustomersBaoTdqGRPC {
+	rpc GetAllAsync(EmptyRequest) returns (CustomersBaoTdqList);
+    rpc GetAllSales(EmptyRequest) returns (SalesConsultantBaoTdqList);
+    rpc GetByIdAsync(CustomerBaoTdqGrpcIdRequest) returns (CustomersBaoTdqGrpc);
+    rpc SearchWithPaging(GetAllWithSearchAndPaging) returns (SearchResult);
+
+    rpc CreateAsync(CustomersBaoTdqGrpcCreateRequest) returns (MutationRelay);
+    rpc UpdateAsync(CustomersBaoTdqGrpcUpdateRequest) returns (MutationRelay);
+    rpc DeleteAsync(CustomerBaoTdqGrpcIdRequest) returns(MutationRelay);
+}
+
+message EmptyRequest {}
+
+message CustomersBaoTdqList {
+	repeated CustomersBaoTdqGrpc Items = 1;
+}
+
+message SearchResult {
+    int32 totalItems = 1;
+    int32 totalPages = 2;
+    int32 currentPage = 3;
+    int32 pageSize = 4;
+
+    repeated CustomersBaoTdqGrpc items = 5;
+}
+
+message CustomersBaoTdqGrpc {
+    int32 customerBaoTdqid = 1;
+    string fullName = 2;
+    string phoneNumber = 3;
+    string email = 4;
+    string address = 5;
+    int32 dateOfBirth = 6;
+    bool isVip = 7;
+    double totalSpent = 8;
+    int32 createdAt = 9;
+    int32 updatedAt = 10;
+    int32 salesConsultantId = 11;
+    SalesConsultantBaoTdqGrpc salesConsultant = 12;
+}
+
+message SalesConsultantBaoTdqList {
+    repeated SalesConsultantBaoTdqGrpc Items = 1; 
+}
+
+message SalesConsultantBaoTdqGrpc {
+    int32 salesConsultantId = 1;
+    string fullName = 2;
+}
+
+message GetAllWithSearchAndPaging {
+    int32 currentPage = 1;
+    int32 pageSize = 2;
+    string fullName = 3;
+    google.protobuf.BoolValue isVip = 4;       
+    google.protobuf.Int32Value salesConsultantId = 5;
+}
+
+message CustomerBaoTdqGrpcIdRequest {
+    int32 id = 1;
+}
+
+message CustomersBaoTdqGrpcCreateRequest {
+    string fullName = 1;
+    string phoneNumber = 2;
+    string email = 3;
+    string address = 4;
+    int32 dateOfBirth = 5;
+    bool isVip = 6;
+    int32 salesConsultantId = 7;
+}
+
+message CustomersBaoTdqGrpcUpdateRequest {
+    int32 customerBaoTDQid = 1;
+    string fullName = 2;
+    string phoneNumber = 3;
+    string email = 4;
+    string address = 5;
+    int32 dateOfBirth = 6;
+    bool isVip = 7;
+    double totalSpent = 8;
+    int32 salesConsultantId = 9;
+}
+
+
+message MutationRelay {
+    int32 result = 1;
+    string message = 2;
+} 

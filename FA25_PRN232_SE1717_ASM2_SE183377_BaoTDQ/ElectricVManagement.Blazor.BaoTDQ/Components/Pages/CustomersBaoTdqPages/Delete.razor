@@ -1,0 +1,135 @@
+﻿@page "/delete"
+@using ElectricVManagement.Repositories.BaoTDQ.Models
+@using ElectricVManagement.Services.BaoTDQ.DTOs
+@using Newtonsoft.Json
+@using System.Text
+@inject HttpClient _httpClient
+@inject NavigationManager NavigationManager
+@inject IHttpContextAccessor HttpContextAccessor
+@rendermode InteractiveServer
+
+<PageTitle>Delete Customer</PageTitle>
+
+<h3>Delete Customer</h3>
+
+@if (customer is null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <EditForm Model="customer" OnValidSubmit="DeleteCustomer" FormName="delete">
+        <DataAnnotationsValidator />
+        <ValidationSummary class="text-danger" />
+
+        <div class="card p-3 mb-3">
+            <p>Are you sure you want to delete this customer?</p>
+
+            <dl class="row">
+                <dt class="col-sm-3">Full Name</dt>
+                <dd class="col-sm-9">@customer.FullName</dd>
+
+                <dt class="col-sm-3">Phone Number</dt>
+                <dd class="col-sm-9">@customer.PhoneNumber</dd>
+
+                <dt class="col-sm-3">Email</dt>
+                <dd class="col-sm-9">@customer.Email</dd>
+
+                <dt class="col-sm-3">Address</dt>
+                <dd class="col-sm-9">@customer.Address</dd>
+
+                <dt class="col-sm-3">Date of Birth</dt>
+                <dd class="col-sm-9">@customer.DateOfBirth?.ToString("MM/dd/yyyy")</dd>
+
+                <dt class="col-sm-3">VIP</dt>
+                <dd class="col-sm-9">@((customer.IsVip) ? "Yes" : "No")</dd>
+
+                <dt class="col-sm-3">Total Spent</dt>
+                <dd class="col-sm-9">@customer.TotalSpent</dd>
+
+                <dt class="col-sm-3">Sales Consultant Id</dt>
+                <dd class="col-sm-9">@customer.SalesConsultantId</dd>
+            </dl>
+
+            <button type="submit" class="btn btn-danger me-2 mb-5" disabled="@(customer is null)">Delete</button>
+            <a class="btn btn-secondary" href="/customers">Back to List</a>
+        </div>
+    </EditForm>
+}
+
+@code {
+    private CustomersBaoTdq? customer;
+
+    [SupplyParameterFromQuery]
+    public int CustomerBaoTdqid { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadCustomerAsync();
+    }
+
+    private async Task LoadCustomerAsync()
+    {
+        try
+        {
+            var tokenString = HttpContextAccessor.HttpContext.Request.Cookies["TokenString"];
+            if (!string.IsNullOrEmpty(tokenString))
+            {
+                _httpClient.DefaultRequestHeaders.Authorization =
+                    new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", tokenString);
+            }
+
+            var response = await _httpClient.GetAsync($"/api/customer/{CustomerBaoTdqid}");
+            if (response.IsSuccessStatusCode)
+            {
+                var content = await response.Content.ReadAsStringAsync();
+                var result = JsonConvert.DeserializeObject<ApiResponse<CustomersBaoTdq>>(content);
+                customer = result?.Data;
+
+                if (customer == null)
+                    NavigationManager.NavigateTo("/notfound");
+            }
+            else
+            {
+                NavigationManager.NavigateTo("/notfound");
+            }
+        }
+        catch
+        {
+            NavigationManager.NavigateTo("/notfound");
+        }
+    }
+
+    private async Task DeleteCustomer()
+    {
+        if (customer == null) return;
+
+
+        var tokenString = HttpContextAccessor.HttpContext.Request.Cookies["TokenString"];
+        if (!string.IsNullOrEmpty(tokenString))
+        {
+            _httpClient.DefaultRequestHeaders.Authorization =
+                new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", tokenString);
+        }
+
+        // Send DELETE request with JSON body
+        var request = new HttpRequestMessage
+        {
+            Method = HttpMethod.Delete,
+            RequestUri = new Uri("/api/customer", UriKind.Relative),
+            Content = new StringContent(JsonConvert.SerializeObject(customer), Encoding.UTF8, "application/json")
+        };
+
+        var response = await _httpClient.SendAsync(request);
+        if (response.IsSuccessStatusCode)
+        {
+            NavigationManager.NavigateTo("/customers");
+        }
+        else
+        {
+            var content = await response.Content.ReadAsStringAsync();
+            Console.WriteLine($"Delete failed: {content}");
+        }
+
+    }
+}

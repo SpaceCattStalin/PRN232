@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ\\ElectricVManagement.CustomersBaoTdq.Microservices.BaoTDQ.csproj",
+        "Action": "StartWithoutDebugging",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "ElectricVManagement.SalesConsultantBaoTdq.BaoTDQ\\ElectricVManagement.SalesConsultantBaoTdq.Microservices.BaoTDQ.csproj",
+        "Action": "StartWithoutDebugging",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "ElectricVManagement.OcelotAPIGateway.BaoTDQ\\ElectricVManagement.OcelotAPIGateway.BaoTDQ.csproj",
+        "Action": "StartWithoutDebugging",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "ElectricVManagement.MauiBlazorApp.BaoTDQ\\ElectricVManagement.MauiBlazorApp.BaoTDQ.csproj",
+        "Action": "Start",
+        "DebugTarget": "Medium Phone API 36.0 (Android 16.0 - API 36)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,296 @@
+﻿@page "/CustomersBaoTdq/CustomersBaoTdqForm"
+@page "/CustomersBaoTdq/CustomersBaoTdqForm/{CustomerBaoTdqid:int}"
+@using ElectricVManagement.Blazor2.BaoTDQ.GraphQLClients
+@using ElectricVManagement.Blazor2.BaoTDQ.Models
+
+@inject ILogger<CustomersBaoTdqForm> Logger
+@inject GraphQLConsumer _client;
+@inject NavigationManager _navigationManager
+
+<h3>Customer Form</h3>
+
+@if (showSuccessMessage)
+{
+    <div class="alert alert-success mt-3" role="alert">
+        @successMessage
+    </div>
+}
+@if (customer == null)
+{
+    <div class="text-center mt-4">
+        <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+        <div class="mt-2">Loading customer data...</div>
+    </div>
+}
+else
+{
+    <div class="card shadow border-1">
+        <div class="card-header bg-primary text-white py-3">
+            <h5 class="mb-0">
+                <i class="bi bi-person-circle me-2"></i> @(CustomerBaoTdqid == 0 ? "Create New Customer" : "Edit Customer")
+            </h5>
+        </div>
+
+        <div class="card-body">
+            <EditForm Model="customer" OnValidSubmit="HandleValidSubmit">
+                <DataAnnotationsValidator />
+                <ValidationSummary class="alert alert-danger" />
+
+                <div class="row g-4">
+                    <!-- Full Name -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Full Name</label>
+                        <InputText class="form-control" @bind-Value="customer.FullName" />
+                        <ValidationMessage For="@(() => customer.FullName)" class="text-danger small mt-1" />
+                    </div>
+
+                    <!-- Phone Number -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Phone Number</label>
+                        <InputText class="form-control" @bind-Value="customer.PhoneNumber" />
+                        <ValidationMessage For="@(() => customer.PhoneNumber)" class="text-danger small mt-1" />
+                    </div>
+
+                    <!-- Email -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Email</label>
+                        <InputText class="form-control" @bind-Value="customer.Email" />
+                        <ValidationMessage For="@(() => customer.Email)" class="text-danger small mt-1" />
+                    </div>
+
+                    <!-- Address -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Address</label>
+                        <InputText class="form-control" @bind-Value="customer.Address" />
+                        <ValidationMessage For="@(() => customer.Address)" class="text-danger small mt-1" />
+                    </div>
+
+                    <!-- Date of Birth -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Date of Birth</label>
+                        <InputDate class="form-control" @bind-Value="CustomerDOBAsDateTime" />
+                        <ValidationMessage For="@(() => customer.DateOfBirth)" class="text-danger small mt-1" />
+                    </div>
+
+                    <!-- Is VIP -->
+                    <div class="col-md-6 form-check mt-4">
+                        <InputCheckbox class="form-check-input" @bind-Value="customer.IsVip" />
+                        <label class="form-check-label fw-semibold ms-1">VIP Customer</label>
+                    </div>
+
+                    <!-- Total Spent -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Total Spent (₫)</label>
+                        <InputNumber class="form-control" @bind-Value="customer.TotalSpent" />
+                    </div>
+
+                    <!-- Sales Consultant -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Sales Consultant</label>
+                        <InputSelect class="form-select" @bind-Value="customer.SalesConsultantId">
+                            <option value="0">-- Select Consultant --</option>
+                            @foreach (var sc in salesConsultants)
+                            {
+                                <option value="@sc.SalesConsultantId">@sc.FullName</option>
+                            }
+                        </InputSelect>
+                        <ValidationMessage For="@(() => customer.SalesConsultantId)" class="text-danger small mt-1" />
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between mt-4 pt-3 border-top">
+                    <button type="button" class="btn btn-outline-secondary" @onclick="NavigateBack">
+                        <i class="bi bi-arrow-left-circle me-1"></i> Back
+                    </button>
+                    <button type="submit" class="btn btn-primary px-4">
+                        <i class="bi bi-check-circle me-1"></i> Save
+                    </button>
+                </div>
+            </EditForm>
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter]
+    public int CustomerBaoTdqid { get; set; }
+
+    private CustomersBaoTdq customer;
+    private List<SalesConsultantBaoTdq> salesConsultants = new();
+
+    private bool showSuccessMessage = false;
+    private string successMessage = "Customer saved successfully! Redirecting...";
+
+    private DateTime? CustomerDOBAsDateTime
+    {
+        get
+        {
+            if (customer?.DateOfBirth.HasValue == true)
+            {
+                int value = customer.DateOfBirth.Value;
+
+                int year = value / 10000;
+                int month = (value / 100) % 100;
+                int day = value % 100;
+
+                try
+                {
+                    return new DateTime(year, month, day);
+                }
+                catch
+                {
+                    return null;
+                }
+            }
+
+            return null;
+        }
+        set
+        {
+            if (customer != null)
+            {
+                if (value.HasValue)
+                {
+                    customer.DateOfBirth = int.Parse(value.Value.ToString("yyyyMMdd"));
+                }
+                else
+                {
+                    customer.DateOfBirth = null;
+                }
+            }
+        }
+    }
+
+
+    protected override async Task OnInitializedAsync()
+    {
+
+        if (!await _authService.IsLoggedIn())
+        {
+            _navigationManager.NavigateTo("/login", true);
+            return;
+        }
+        if (CustomerBaoTdqid == 0)
+        {
+            bool hasPermission = await _authService.HasPermission(Permissions.Permissions.CustomerCreate);
+            if (!hasPermission)
+            {
+                _navigationManager.NavigateTo("/denied");
+            }
+
+            // NEW: Initialize customer for creation
+            customer = new CustomersBaoTdq
+            {
+                TotalSpent = 0,
+                IsVip = false,
+                // DateOfBirth will be handled by the setter of CustomerDOBAsDateTime when the user inputs
+            };
+        }
+        else
+        {
+            bool hasPermission = await _authService.HasPermission(Permissions.Permissions.CustomerEdit);
+            if (!hasPermission)
+            {
+                _navigationManager.NavigateTo("/denied");
+            }
+
+            customer = await _client.GetCustomer(CustomerBaoTdqid);
+
+            if (customer == null)
+            {
+                Logger.LogWarning($"Customer with ID {CustomerBaoTdqid} not found.");
+                _navigationManager.NavigateTo("/CustomersBaoTdq/CustomersBaoTdqList");
+            }
+        }
+
+        salesConsultants = await _client.GetAllSales();
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        int result;
+        string operation;
+
+        try
+        {
+            if (CustomerBaoTdqid == 0)
+            {
+                result = await _client.Create(customer);
+                operation = "created";
+
+                if (result > 0)
+                {
+                    successMessage = $"Customer {operation} successfully! Redirecting...";
+                    showSuccessMessage = true;
+
+                    await Task.Delay(1500);
+                    NavigateBack();
+                }
+                else
+                {
+                    successMessage = $"Failed to {operation} customer. The server returned an unexpected result.";
+                    Logger.LogWarning("Customer {Operation} failed: returned ID was {Result}", operation, result);
+                    showSuccessMessage = true;
+                    await Task.Delay(5000);
+                    showSuccessMessage = false;
+                }
+            }
+            else
+            {
+                operation = "update";
+
+                var customerToUpdate = new CustomersBaoTdq
+                {
+                    CustomerBaoTdqid = customer.CustomerBaoTdqid,
+                    IsVip = customer.IsVip,
+                    SalesConsultantId = customer.SalesConsultantId,
+                    TotalSpent = customer.TotalSpent,
+                    Address = customer.Address,
+                    DateOfBirth = customer.DateOfBirth.Value,
+                    Email = customer.Email,
+                    FullName = customer.FullName,
+                    PhoneNumber = customer.PhoneNumber,
+                    UpdatedAt = (int)DateTimeOffset.Now.ToUnixTimeSeconds(),
+                    CreatedAt = customer.CreatedAt
+                };
+
+                result = await _client.UpdateCustomer(customerToUpdate);
+
+                if (result > 0)
+                {
+                    successMessage = $"Customer {operation} successfully! Redirecting...";
+                    showSuccessMessage = true;
+
+                    await Task.Delay(1500);
+                    NavigateBack();
+                }
+                else
+                {
+                    successMessage = $"Failed to {operation} customer. The server returned an unexpected result.";
+                    Logger.LogWarning("Customer {Operation} failed: returned ID was {Result}", operation, result);
+                    showSuccessMessage = true;
+                    await Task.Delay(5000);
+                    showSuccessMessage = false;
+                }
+            }
+
+
+        }
+        catch (Exception ex)
+        {
+            Logger.LogError(ex, "Error during save operation for customer ID {Id}.", CustomerBaoTdqid);
+            successMessage = $"An error occurred: {ex.Message}";
+            showSuccessMessage = true;
+            await Task.Delay(1000);
+            showSuccessMessage = false;
+        }
+    }
+
+
+    private void NavigateBack()
+    {
+        _navigationManager.NavigateTo("/CustomersBaoTdq/CustomersBaoTdqList");
+    }
+}

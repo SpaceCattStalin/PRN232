@@ -1,0 +1,193 @@
+﻿@page "/"
+@using ElectricVManagement.BusinessObject.Shared.Models.BaoTDQ
+@using System.Text.Json
+@using System.Text
+@using Microsoft.Maui.Devices
+@using Microsoft.AspNetCore.Components.Forms
+
+<div class="container-fluid py-4">
+    <h3 class="mb-4">Customer Form</h3>
+
+    <!-- Success / Error Message -->
+    @if (!string.IsNullOrEmpty(Message))
+    {
+        <div class="alert @MessageCssClass text-center fw-semibold">
+            @Message
+        </div>
+    }
+
+    <div class="card shadow border-0">
+        <div class="card-header bg-primary text-white py-3">
+            <h5 class="mb-0">
+                <i class="bi bi-person-circle me-2"></i> @(isEditing ? "Edit Customer" : "Create New Customer")
+            </h5>
+        </div>
+
+        <div class="card-body p-4">
+            <EditForm Model="@customer" OnValidSubmit="HandleValidSubmit">
+                <DataAnnotationsValidator />
+                <ValidationSummary class="alert alert-danger" />
+
+                <div class="row g-3">
+                    <!-- Full Name -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Full Name</label>
+                        <InputText class="form-control" @bind-Value="customer.FullName" />
+                        <ValidationMessage For="@(() => customer.FullName)" class="text-danger small mt-1" />
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Phone Number</label>
+                        <InputText class="form-control" @bind-Value="customer.PhoneNumber" />
+                    </div>
+
+                    <!-- Email -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Email</label>
+                        <InputText class="form-control" @bind-Value="customer.Email" />
+                    </div>
+
+                    <!-- Address -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Address</label>
+                        <InputText class="form-control" @bind-Value="customer.Address" />
+                    </div>
+
+                    <!-- Date of Birth -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Date of Birth</label>
+                        <InputDate class="form-control" @bind-Value="CustomerDOBAsDateTime" />
+                    </div>
+
+                    <!-- VIP Checkbox -->
+                    <div class="col-md-6 mt-4">
+                        <InputCheckbox class="form-check-input" @bind-Value="customer.IsVip" />
+                        <label class="form-check-label fw-semibold ms-2">VIP Customer</label>
+                    </div>
+
+                    <!-- Total Spent -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Total Spent (₫)</label>
+                        <InputNumber class="form-control" @bind-Value="customer.TotalSpent" />
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between mt-4 pt-3 border-top">
+                    <button type="button" class="btn btn-outline-secondary" @onclick="ResetForm">
+                        <i class="bi bi-arrow-clockwise me-1"></i> Reset
+                    </button>
+                    <button type="submit" class="btn btn-primary px-4">
+                        <i class="bi bi-check-circle me-1"></i> Save
+                    </button>
+                </div>
+            </EditForm>
+        </div>
+    </div>
+</div>
+
+@code {
+    private CustomersBaoTdq customer = new()
+    {
+        FullName = "",
+        PhoneNumber = "",
+        Email = "",
+        Address = "",
+        IsVip = false,
+        TotalSpent = 0,
+    };
+
+    private bool isEditing = false;
+    private string Message = string.Empty;
+    private string MessageCssClass = string.Empty;
+
+    private DateTime? CustomerDOBAsDateTime
+    {
+        get
+        {
+            if (customer?.DateOfBirth.HasValue == true)
+            {
+                DateTime baseDate = new DateTime(1900, 1, 1);
+                return baseDate.AddDays(customer.DateOfBirth.Value).Date;
+            }
+            return null;
+        }
+        set
+        {
+            if (value.HasValue)
+            {
+                DateTime baseDate = new DateTime(1900, 1, 1);
+                customer.DateOfBirth = (int)(value.Value.Date - baseDate).TotalDays;
+            }
+            else
+            {
+                customer.DateOfBirth = null;
+            }
+        }
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        Message = string.Empty;
+        MessageCssClass = "alert-info";
+        try
+        {
+            await SubmitCustomerAsync(customer);
+        }
+        catch (Exception ex)
+        {
+            Message = $"⚠️ Unexpected error: {ex.Message}";
+            MessageCssClass = "alert-warning";
+        }
+    }
+
+    public async Task SubmitCustomerAsync(CustomersBaoTdq customer)
+    {
+        try
+        {
+       var handler = new HttpClientHandler();
+
+    #if ANDROID
+    handler.ServerCertificateCustomValidationCallback = (msg, cert, chain, errors) => true;
+    #endif
+
+    using var httpClient = new HttpClient(handler);
+
+            // Serialize object to JSON
+            var serializedContent = JsonSerializer.Serialize(customer);
+            var content = new StringContent(serializedContent, Encoding.UTF8, "application/json");
+
+            // Determine base address (Android vs Windows)
+            string baseAddress = DeviceInfo.Platform == DevicePlatform.Android
+                // ? "https:10.0.2.2:7163/customer"
+                ? "https://10.0.2.2:7163/customer"
+                : "https://localhost:7163/customer";
+
+            // Send POST request
+            var response = await httpClient.PostAsync(baseAddress, content);
+
+            if (response.IsSuccessStatusCode)
+            {
+                Message = "✅ Customer saved successfully!";
+                MessageCssClass = "alert-success";
+            }
+            else
+            {
+                Message = $"❌ Failed to save customer. Status: {(int)response.StatusCode}";
+                MessageCssClass = "alert-danger";
+            }
+        }
+        catch (Exception ex)
+        {
+            Message = $"⚠️ Exception: {ex.Message}";
+            MessageCssClass = "alert-warning";
+        }
+    }
+
+    private void ResetForm()
+    {
+        customer = new CustomersBaoTdq();
+        isEditing = false;
+        Message = string.Empty;
+    }
+}

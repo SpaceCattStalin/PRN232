@@ -1,0 +1,347 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB199E8-8827-4C9A-8854-64E8638AD02B}|ElectricVManagement.ConsoleApp.BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.consoleapp.baotdq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB199E8-8827-4C9A-8854-64E8638AD02B}|ElectricVManagement.ConsoleApp.BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.consoleapp.baotdq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.repositories.baotdq\\models\\customersbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|solutionrelative:electricvmanagement.repositories.baotdq\\models\\customersbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.repositories.baotdq\\models\\salesconsultantbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|solutionrelative:electricvmanagement.repositories.baotdq\\models\\salesconsultantbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.repositories.baotdq\\models\\systemuseraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|solutionrelative:electricvmanagement.repositories.baotdq\\models\\systemuseraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.repositories.baotdq\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|solutionrelative:electricvmanagement.repositories.baotdq\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.soapservices.baotdq\\soapservices\\customersbaotdqsoapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|solutionrelative:electricvmanagement.soapservices.baotdq\\soapservices\\customersbaotdqsoapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.soapservices.baotdq\\soapmodels\\salesconsultantbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|solutionrelative:electricvmanagement.soapservices.baotdq\\soapmodels\\salesconsultantbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB725F0-AC12-1A4A-0BE0-054A311DB5C2}|ElectricVManagement.Services.BaoTDQ\\ElectricVManagement.Services.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.services.baotdq\\services\\customerbaotdqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB725F0-AC12-1A4A-0BE0-054A311DB5C2}|ElectricVManagement.Services.BaoTDQ\\ElectricVManagement.Services.BaoTDQ.csproj|solutionrelative:electricvmanagement.services.baotdq\\services\\customerbaotdqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.soapservices.baotdq\\soapmodels\\customersbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|solutionrelative:electricvmanagement.soapservices.baotdq\\soapmodels\\customersbaotdq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.repositories.baotdq\\electricvmanagement.repositories.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|solutionrelative:electricvmanagement.repositories.baotdq\\electricvmanagement.repositories.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.repositories.baotdq\\dbcontext\\fa25_prn232_se1717_g1_electricvehiclemanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1A7740-50B4-73E3-A9FE-666EAA58E343}|ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj|solutionrelative:electricvmanagement.repositories.baotdq\\dbcontext\\fa25_prn232_se1717_g1_electricvehiclemanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.soapservices.baotdq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|solutionrelative:electricvmanagement.soapservices.baotdq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.soapservices.baotdq\\electricvmanagement.soapservices.baotdq.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|solutionrelative:electricvmanagement.soapservices.baotdq\\electricvmanagement.soapservices.baotdq.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.soapservices.baotdq\\soapmodels\\systemuseraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|solutionrelative:electricvmanagement.soapservices.baotdq\\soapmodels\\systemuseraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB199E8-8827-4C9A-8854-64E8638AD02B}|ElectricVManagement.ConsoleApp.BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.consoleapp.baotdq\\electricvmanagement.consoleapp.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2FB199E8-8827-4C9A-8854-64E8638AD02B}|ElectricVManagement.ConsoleApp.BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ.csproj|solutionrelative:electricvmanagement.consoleapp.baotdq\\electricvmanagement.consoleapp.baotdq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.soapservices.baotdq\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|solutionrelative:electricvmanagement.soapservices.baotdq\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.soapservices.baotdq\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|solutionrelative:electricvmanagement.soapservices.baotdq\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.soapservices.baotdq\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|solutionrelative:electricvmanagement.soapservices.baotdq\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|c:\\my projects\\prn232\\fa25_prn232_se1717_asm4_se183377_baotdq\\electricvmanagement.soapservices.baotdq\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BCA3800-80E2-48A5-B514-3DCB62D9C7CD}|ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.csproj|solutionrelative:electricvmanagement.soapservices.baotdq\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 264,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SystemUserAccount.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\Models\\SystemUserAccount.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.Repositories.BaoTDQ\\Models\\SystemUserAccount.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\Models\\SystemUserAccount.cs",
+              "RelativeToolTip": "ElectricVManagement.Repositories.BaoTDQ\\Models\\SystemUserAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T09:00:55.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SalesConsultantBaoTdq.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\Models\\SalesConsultantBaoTdq.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.Repositories.BaoTDQ\\Models\\SalesConsultantBaoTdq.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\Models\\SalesConsultantBaoTdq.cs",
+              "RelativeToolTip": "ElectricVManagement.Repositories.BaoTDQ\\Models\\SalesConsultantBaoTdq.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:28:48.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomersBaoTdq.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\Models\\CustomersBaoTdq.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.Repositories.BaoTDQ\\Models\\CustomersBaoTdq.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\Models\\CustomersBaoTdq.cs",
+              "RelativeToolTip": "ElectricVManagement.Repositories.BaoTDQ\\Models\\CustomersBaoTdq.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAzwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:28:40.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ\\Program.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.ConsoleApp.BaoTDQ\\Program.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ\\Program.cs",
+              "RelativeToolTip": "ElectricVManagement.ConsoleApp.BaoTDQ\\Program.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAiwGQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:35:37.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.Repositories.BaoTDQ\\UnitOfWork.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\UnitOfWork.cs",
+              "RelativeToolTip": "ElectricVManagement.Repositories.BaoTDQ\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T09:23:08.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomersBaoTDQSoapService.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\SoapServices\\CustomersBaoTDQSoapService.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.SoapServices.BaoTDQ\\SoapServices\\CustomersBaoTDQSoapService.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\SoapServices\\CustomersBaoTDQSoapService.cs",
+              "RelativeToolTip": "ElectricVManagement.SoapServices.BaoTDQ\\SoapServices\\CustomersBaoTDQSoapService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwv20AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:28:16.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalesConsultantBaoTdq.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\SalesConsultantBaoTdq.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\SalesConsultantBaoTdq.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\SalesConsultantBaoTdq.cs",
+              "RelativeToolTip": "ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\SalesConsultantBaoTdq.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T08:56:25.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerBaoTdqService.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Services.BaoTDQ\\Services\\CustomerBaoTdqService.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.Services.BaoTDQ\\Services\\CustomerBaoTdqService.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Services.BaoTDQ\\Services\\CustomerBaoTdqService.cs",
+              "RelativeToolTip": "ElectricVManagement.Services.BaoTDQ\\Services\\CustomerBaoTdqService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDYAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T09:03:35.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomersBaoTdq.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\CustomersBaoTdq.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\CustomersBaoTdq.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\CustomersBaoTdq.cs",
+              "RelativeToolTip": "ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\CustomersBaoTdq.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAQwEQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T08:56:13.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ElectricVManagement.Repositories.BaoTDQ.csproj",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj",
+              "RelativeDocumentMoniker": "ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj",
+              "RelativeToolTip": "ElectricVManagement.Repositories.BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-28T09:00:19.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FA25_PRN232_SE1717_G1_ElectricVehicleManagementContext.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\DbContext\\FA25_PRN232_SE1717_G1_ElectricVehicleManagementContext.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.Repositories.BaoTDQ\\DbContext\\FA25_PRN232_SE1717_G1_ElectricVehicleManagementContext.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.Repositories.BaoTDQ\\DbContext\\FA25_PRN232_SE1717_G1_ElectricVehicleManagementContext.cs",
+              "RelativeToolTip": "ElectricVManagement.Repositories.BaoTDQ\\DbContext\\FA25_PRN232_SE1717_G1_ElectricVehicleManagementContext.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAswHMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T09:00:57.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\Program.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.SoapServices.BaoTDQ\\Program.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\Program.cs",
+              "RelativeToolTip": "ElectricVManagement.SoapServices.BaoTDQ\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:19:31.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ElectricVManagement.SoapServices.BaoTDQ.http",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.http",
+              "RelativeDocumentMoniker": "ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.http",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.http",
+              "RelativeToolTip": "ElectricVManagement.SoapServices.BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-04T08:32:02.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SystemUserAccount.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\SystemUserAccount.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\SystemUserAccount.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\SystemUserAccount.cs",
+              "RelativeToolTip": "ElectricVManagement.SoapServices.BaoTDQ\\SoapModels\\SystemUserAccount.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwEsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T08:56:31.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ElectricVManagement.SoapServices.BaoTDQ\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ElectricVManagement.SoapServices.BaoTDQ\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T08:44:23.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ElectricVManagement.ConsoleApp.BaoTDQ.csproj",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ.csproj",
+              "RelativeDocumentMoniker": "ElectricVManagement.ConsoleApp.BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ.csproj",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ.csproj",
+              "RelativeToolTip": "ElectricVManagement.ConsoleApp.BaoTDQ\\ElectricVManagement.ConsoleApp.BaoTDQ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-04T08:22:31.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ElectricVManagement.SoapServices.BaoTDQ\\appsettings.Development.json",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\appsettings.Development.json",
+              "RelativeToolTip": "ElectricVManagement.SoapServices.BaoTDQ\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T08:32:04.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\appsettings.json",
+              "RelativeDocumentMoniker": "ElectricVManagement.SoapServices.BaoTDQ\\appsettings.json",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\appsettings.json",
+              "RelativeToolTip": "ElectricVManagement.SoapServices.BaoTDQ\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T09:24:45.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ElectricVManagement.SoapServices.BaoTDQ\\WeatherForecast.cs",
+              "ToolTip": "C:\\My Projects\\PRN232\\FA25_PRN232_SE1717_ASM4_SE183377_BaoTDQ\\ElectricVManagement.SoapServices.BaoTDQ\\WeatherForecast.cs",
+              "RelativeToolTip": "ElectricVManagement.SoapServices.BaoTDQ\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T07:45:08.817Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

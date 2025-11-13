@@ -1,0 +1,151 @@
+﻿@using ElectricVManagement.Repositories.BaoTDQ.Models
+@* @model IEnumerable<ElectricVManagement.Repositories.BaoTDQ.Models.CustomersBaoTdq> *@
+@model IEnumerable<CustomerVm>
+@{
+    ViewData["Title"] = "Index";
+    var selectedConsultantId = ViewBag.SaleConsultant as int?;
+    var totalPages = ViewBag.TotalPages as int? ?? 1;
+    var currentPage = ViewBag.CurrentPage as int? ?? 1;
+    var fullname = ViewBag.FullName as string;
+    var isVip = ViewBag.IsVip as bool?;
+    var consultants = ViewBag.SaleConsultants as List<SalesConsultantBaoTdq> ?? new List<SalesConsultantBaoTdq>();
+}
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["SuccessMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        @TempData["ErrorMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New</a>
+</p>
+
+
+<form method="get" class="row g-3 mb-4">
+
+    <div class="col-12 col-md-4 col-lg-3">
+        <label class="form-label">Fullname</label>
+        <input type="text" name="Fullname" class="form-control" placeholder="Enter fullname" value="@fullname" />
+    </div>
+
+    <div class="col-12 col-md-3">
+        <label class="form-label">Is VIP</label>
+        <select name="isVip" class="form-select">
+            <option value="">All</option>
+            <option value="true" selected="@(isVip == true ? "selected" : null)">Yes</option>
+            <option value="false" selected="@(isVip == false ? "selected" : null)">No</option>
+        </select>
+    </div>
+
+    <div class="col-12 col-md-4 col-lg-3">
+        <label class="form-label">Sales Consultant</label>
+        <select name="SalesConsultant" class="form-select">
+            <option value="">-- Select consultant --</option>
+            @foreach (var consultant in consultants)
+            {
+                <option value="@consultant.SalesConsultantId" selected="@(consultant.SalesConsultantId == selectedConsultantId)">@consultant.FullName</option>
+            }
+        </select>
+    </div>
+
+
+    <div class="col-12 col-lg-3 d-grid align-self-end">
+        <button type="submit" class="btn btn-primary">
+            <i class="bi bi-search"></i> Search
+        </button>
+    </div>
+
+  
+</form>
+
+<table style="width:100%; border-collapse: collapse; margin-top: 20px;">
+    <thead>
+        <tr style="background-color: #2c3e50; color: white; text-align: left;">
+            <th style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayNameFor(model => model.FullName)</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayNameFor(model => model.PhoneNumber)</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayNameFor(model => model.Email)</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayNameFor(model => model.Address)</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayNameFor(model => model.DateOfBirth)</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayNameFor(model => model.IsVip)</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayNameFor(model => model.TotalSpent)</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayNameFor(model => model.SalesConsultantName)</th>
+            <th style="padding: 12px; border: 1px solid #ddd;"></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayFor(modelItem => item.FullName)</td>
+                <td style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayFor(modelItem => item.PhoneNumber)</td>
+                <td style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayFor(modelItem => item.Email)</td>
+                <td style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayFor(modelItem => item.Address)</td>
+                // <td style="padding: 12px; border: 1px solid #ddd;">
+                //     @(item.DateOfBirthDisplay?.ToString("dd/MM/yyyy"))
+                // </td>
+                <td style="padding: 12px; border: 1px solid #ddd;">
+                    @(item.IsVip == true ? "Yes" : "No")
+                </td>
+                <td style="padding: 12px; border: 1px solid #ddd;">
+                    @(string.Format("{0:N0}", item.TotalSpent))
+                </td>
+                <td style="padding: 12px; border: 1px solid #ddd;">@Html.DisplayFor(modelItem => item.SalesConsultantName)</td>
+                <td style="padding: 12px; border: 1px solid #ddd;">
+                    <div style="display: flex; gap: 12px; align-items: center;">
+                        <a style="color: #2980b9; text-decoration: none;" asp-action="Edit" asp-route-id="@item.CustomerBaoTdqid">Edit</a>
+                        <a style="color: #2980b9; text-decoration: none;" asp-action="Details" asp-route-id="@item.CustomerBaoTdqid">Details</a>
+                        <a style="color: #c0392b; text-decoration: none;" asp-action="Delete" asp-route-id="@item.CustomerBaoTdqid">Delete</a>
+                    </div>
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (totalPages > 1)
+{
+    <nav class="mt-3 d-flex justify-content-center">
+        <ul class="pagination flex-wrap">
+            <li class="page-item @(currentPage == 1 ? "disabled" : "")">
+                <a class="page-link"
+                   asp-route-page="@(currentPage - 1)"
+                   asp-route-Fullname="@fullname"
+                   asp-route-isVip="@isVip"
+                   asp-route-selectedConsultantId="@selectedConsultantId">«</a>
+            </li>
+            @for (int i = 1; i <= totalPages; i++)
+            {
+                <li class="page-item @(i == currentPage ? "active" : "")">
+                    <a class="page-link"
+                       asp-route-page="@i"
+                       asp-route-Fullname="@fullname"
+                       asp-route-isVip="@isVip"
+                       asp-route-selectedConsultantId="@selectedConsultantId">@i</a>
+                </li>
+            }
+            <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
+                <a class="page-link"
+                   asp-route-page="@(currentPage + 1)"
+                   asp-route-Fullname="@fullname"
+                   asp-route-isVip="@isVip"
+                   asp-route-selectedConsultantId="@selectedConsultantId">»</a>
+            </li>
+        </ul>
+    </nav>
+}

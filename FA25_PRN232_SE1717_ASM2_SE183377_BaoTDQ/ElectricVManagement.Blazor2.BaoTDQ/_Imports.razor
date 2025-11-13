@@ -1,0 +1,17 @@
+﻿@using System.Net.Http
+@using System.Net.Http.Json
+@using ElectricVManagement.Blazor2.BaoTDQ.GraphQLClients
+@using ElectricVManagement.Blazor2.BaoTDQ.Service
+@using Microsoft.AspNetCore.Components.Forms
+@using Microsoft.AspNetCore.Components.Routing
+@using Microsoft.AspNetCore.Components.Web
+@using Microsoft.AspNetCore.Components.Web.Virtualization
+@using Microsoft.AspNetCore.Components.WebAssembly.Http
+@using Microsoft.JSInterop
+@using ElectricVManagement.Blazor2.BaoTDQ
+@using ElectricVManagement.Blazor2.BaoTDQ.Layout
+
+@inject GraphQLConsumer _client;
+@inject NavigationManager _navigationManager
+@inject AuthorizationService _authService
+@inject IJSRuntime _jSRuntime;

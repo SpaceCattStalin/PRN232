@@ -1,0 +1,326 @@
+﻿@page "/CustomersBaoTdq/CustomersBaoTdqForm"
+@page "/CustomersBaoTdq/CustomersBaoTdqForm/{CustomerBaoTdqid:int}"
+@using ElectricVManagement.WebApp.BaoTDQ.Protos
+@using ElectricVManagement.WebApp.BaoTDQ.ViewModels
+@using System.ComponentModel.DataAnnotations
+
+@inject ILogger<CustomersBaoTdqForm> Logger
+@inject CustomersBaoTdqGRPC.CustomersBaoTdqGRPCClient _grpcClient
+@inject NavigationManager _navigationManager
+
+<h3>Customer Form</h3>
+
+@if (showSuccessMessage)
+{
+    <div class="alert alert-success mt-3" role="alert">@successMessage</div>
+}
+@if (customer == null)
+{
+    <div class="text-center mt-4">
+        <div class="spinner-border text-primary" role="status"></div>
+        <div class="mt-2">Loading customer data...</div>
+    </div>
+}
+else
+{
+    <div class="card shadow border-1">
+        <div class="card-header bg-primary text-white py-3">
+            <h5 class="mb-0">
+                <i class="bi bi-person-circle me-2"></i>
+                @(CustomerBaoTdqid == 0 ? "Create New Customer" : "Edit Customer")
+            </h5>
+        </div>
+
+        <div class="card-body">
+            <EditForm Model="customer" OnValidSubmit="HandleValidSubmit">
+                <DataAnnotationsValidator />
+                <ValidationSummary class="alert alert-danger" />
+
+                <div class="row g-4">
+                    <!-- Full Name -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Full Name</label>
+                        <InputText class="form-control" @bind-Value="customer.FullName" />
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Phone</label>
+                        <InputText class="form-control" @bind-Value="customer.PhoneNumber" />
+                    </div>
+
+                    <!-- Email -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Email</label>
+                        <InputText class="form-control" @bind-Value="customer.Email" />
+                    </div>
+
+                    <!-- Address -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Address</label>
+                        <InputText class="form-control" @bind-Value="customer.Address" />
+                    </div>
+
+                    <!-- DOB -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Date of Birth</label>
+                        <InputDate class="form-control" @bind-Value="CustomerDOBAsDateTime" />
+                    </div>
+
+                    <!-- VIP -->
+                    <div class="col-md-6 form-check mt-4">
+                        <InputCheckbox class="form-check-input" @bind-Value="customer.IsVip" />
+                        <label class="form-check-label fw-semibold ms-1">VIP Customer</label>
+                    </div>
+
+                    <!-- Total Spent -->
+                    @* <div class="col-md-6">
+                        <label class="form-label fw-semibold">Total Spent (₫)</label>
+                        <InputNumber class="form-control" @bind-Value="customer.TotalSpent" />
+                    </div> *@
+                    <!-- Total Spent -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Total Spent (₫)</label>
+                        <InputNumber class="form-control"
+                                     @bind-Value="customer.TotalSpent"
+                                     disabled="@(CustomerBaoTdqid == 0)" />
+                    </div>
+
+
+                    <!-- Sales Consultant -->
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Sales Consultant</label>
+                        <InputSelect class="form-select" @bind-Value="customer.SalesConsultantId">
+                            <option value="0">-- Select Consultant --</option>
+                            @foreach (var sc in salesConsultants)
+                            {
+                                <option value="@sc.SalesConsultantId">@sc.FullName</option>
+                            }
+                        </InputSelect>
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between mt-4 pt-3 border-top">
+                    <button type="button" class="btn btn-outline-secondary" @onclick="NavigateBack">
+                        <i class="bi bi-arrow-left-circle me-1"></i> Back
+                    </button>
+                    <button type="submit" class="btn btn-primary px-4">
+                        <i class="bi bi-check-circle me-1"></i> Save
+                    </button>
+                </div>
+            </EditForm>
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter] public int CustomerBaoTdqid { get; set; }
+
+    private CustomerViewModel customer;
+    private List<SalesConsultantBaoTdqGrpc> salesConsultants = new();
+    private bool showSuccessMessage = false;
+    private string successMessage = "";
+
+    // Date conversion
+    private DateTime? CustomerDOBAsDateTime
+    {
+        get => customer?.DateOfBirth.HasValue == true
+            ? DateTimeOffset.FromUnixTimeSeconds(customer.DateOfBirth.Value).UtcDateTime.Date
+            : null;
+        set
+        {
+            if (customer != null)
+            {
+                if (value.HasValue)
+                {
+                    customer.DateOfBirth = (int)new DateTimeOffset(value.Value.Date).ToUnixTimeSeconds();
+                }
+                else
+                {
+                    customer.DateOfBirth = null;
+                }
+            }
+        }
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        if (!IsValidForm())
+            return;
+
+        try
+        {
+            if (CustomerBaoTdqid == 0)
+            {
+                var request = new CustomersBaoTdqGrpcCreateRequest
+                {
+                    FullName = customer.FullName,
+                    PhoneNumber = customer.PhoneNumber,
+                    Email = customer.Email,
+                    Address = customer.Address,
+                    DateOfBirth = customer.DateOfBirth.Value,
+                    IsVip = customer.IsVip,
+                    SalesConsultantId = customer.SalesConsultantId
+                };
+
+                var relay = await _grpcClient.CreateAsyncAsync(request);
+
+                successMessage = relay.Result > 0 ? "Customer created successfully!" : relay.Message;
+            }
+            else
+            {
+                var request = new CustomersBaoTdqGrpcUpdateRequest
+                {
+                    CustomerBaoTDQid = customer.CustomerBaoTdqid,
+                    FullName = customer.FullName,
+                    PhoneNumber = customer.PhoneNumber,
+                    Email = customer.Email,
+                    Address = customer.Address,
+                    DateOfBirth = customer.DateOfBirth.Value,
+                    IsVip = customer.IsVip,
+                    TotalSpent = customer.TotalSpent,
+                    SalesConsultantId = customer.SalesConsultantId
+                };
+
+                var relay = await _grpcClient.UpdateAsyncAsync(request);
+
+                successMessage = relay.Result > 0 ? "Customer updated successfully!" : relay.Message;
+            }
+
+            showSuccessMessage = true;
+
+            if (successMessage.Contains("success"))
+            {
+                await Task.Delay(1500);
+                NavigateBack();
+            }
+        }
+        catch (Exception ex)
+        {
+            Logger.LogError(ex, "Error saving customer");
+            successMessage = $"Error: {ex.Message}";
+            showSuccessMessage = true;
+        }
+    }
+    private bool IsValidForm()
+    {
+        var context = new ValidationContext(customer);
+        var results = new List<ValidationResult>();
+
+        bool isValid = Validator.TryValidateObject(customer, context, results, true);
+
+        if (!isValid)
+        {
+            showSuccessMessage = true;
+            successMessage = string.Join("\n", results.Select(r => r.ErrorMessage));
+        }
+
+        return isValid;
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (CustomerBaoTdqid == 0)
+        {
+            customer = new CustomerViewModel { TotalSpent = 0, IsVip = false };
+        }
+        else
+        {
+            try
+            {
+                var grpcCustomer = await _grpcClient.GetByIdAsyncAsync(new CustomerBaoTdqGrpcIdRequest { Id = CustomerBaoTdqid });
+
+                customer = new CustomerViewModel
+                {
+                    CustomerBaoTdqid = grpcCustomer.CustomerBaoTdqid,
+                    FullName = grpcCustomer.FullName,
+                    PhoneNumber = grpcCustomer.PhoneNumber,
+                    Email = grpcCustomer.Email,
+                    Address = grpcCustomer.Address,
+                    DateOfBirth = grpcCustomer.DateOfBirth,
+                    IsVip = grpcCustomer.IsVip,
+                    TotalSpent = grpcCustomer.TotalSpent,
+                    SalesConsultantId = grpcCustomer.SalesConsultantId,
+                    CreatedAt = grpcCustomer.CreatedAt,
+                    UpdatedAt = grpcCustomer.UpdatedAt,
+                    SalesConsultantName = grpcCustomer.SalesConsultant.FullName
+                };
+            }
+            catch (Grpc.Core.RpcException rpcEx)
+            {
+                Logger.LogError(rpcEx, "gRPC error while loading customer {Id}", CustomerBaoTdqid);
+                successMessage = $"Error from server: {rpcEx.Status.Detail}";
+                showSuccessMessage = true;
+
+                _navigationManager.NavigateTo("/CustomersBaoTdq/CustomersBaoTdqList");
+            }
+            catch (Exception ex)
+            {
+                Logger.LogError(ex, "Unexpected error while loading customer {Id}", CustomerBaoTdqid);
+                successMessage = "An unexpected error occurred. Please try again later.";
+                showSuccessMessage = true;
+            }
+        }
+        var grpcConsultants = await _grpcClient.GetAllSalesAsync(new EmptyRequest());
+        salesConsultants = grpcConsultants.Items.ToList();
+    }
+
+    // private async Task HandleValidSubmit()
+    // {
+    //     try
+    //     {
+    //         MutationRelay relay;
+
+    //         if (CustomerBaoTdqid == 0)
+    //         {
+    //             var request = new CustomersBaoTdqGrpcCreateRequest
+    //             {
+    //                 FullName = customer.FullName,
+    //                 PhoneNumber = customer.PhoneNumber,
+    //                 Email = customer.Email,
+    //                 Address = customer.Address,
+    //                 DateOfBirth = customer.DateOfBirth ?? 0, 
+    //                 IsVip = customer.IsVip,
+    //                 SalesConsultantId = customer.SalesConsultantId
+    //             };
+
+    //             relay = await _grpcClient.CreateAsyncAsync(request);
+    //             successMessage = relay.Result > 0 ? "Customer created successfully!" : $"Failed: {relay.Message}";
+    //         }
+    //         else
+    //         {
+    //             var request = new CustomersBaoTdqGrpcUpdateRequest
+    //             {
+    //                 CustomerBaoTDQid = customer.CustomerBaoTdqid,
+    //                 FullName = customer.FullName,
+    //                 PhoneNumber = customer.PhoneNumber,
+    //                 Email = customer.Email,
+    //                 Address = customer.Address,
+    //                 DateOfBirth = customer.DateOfBirth ?? 0,
+    //                 IsVip = customer.IsVip,
+    //                 TotalSpent = customer.TotalSpent,
+    //                 SalesConsultantId = customer.SalesConsultantId
+    //             };
+
+    //             relay = await _grpcClient.UpdateAsyncAsync(request);
+    //             successMessage = relay.Result > 0 ? "Customer updated successfully!" : $"Failed: {relay.Message}";
+    //         }
+
+    //         showSuccessMessage = true;
+
+    //         if (relay.Result > 0)
+    //         {
+    //             await Task.Delay(1500);
+    //             NavigateBack();
+    //         }
+    //     }
+    //     catch (Exception ex)
+    //     {
+    //         Logger.LogError(ex, "Error saving customer");
+    //         successMessage = $"Error: {ex.Message}";
+    //         showSuccessMessage = true;
+    //     }
+    // }
+
+    private void NavigateBack() => _navigationManager.NavigateTo("/CustomersBaoTdq/CustomersBaoTdqList");
+}

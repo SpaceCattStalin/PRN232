@@ -1,0 +1,97 @@
+﻿@attribute [AllowAnonymous]
+@page "/login"
+@using System.IdentityModel.Tokens.Jwt
+@using System.Security.Claims
+@using Microsoft.AspNetCore.Authentication
+@using Microsoft.AspNetCore.Authentication.Cookies
+@using Microsoft.AspNetCore.Authorization
+@inject HttpClient _httpClient
+@inject IHttpContextAccessor HttpContextAccessor
+@inject NavigationManager navigationManager
+
+
+<h3>Login</h3>
+
+@if (!string.IsNullOrEmpty(errorMessage))
+{
+    <div class="alert alert-danger">@errorMessage</div>
+}
+
+<EditForm Model="loginModel" OnValidSubmit="HandleLogin" FormName="LoginForm">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="mb-3">
+        <label for="userName" class="form-label">User Name</label>
+        <InputText id="userName" class="form-control" @bind-Value="loginModel.UserName" />
+    </div>
+
+
+    <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <InputText id="password" class="form-control" @bind-Value="loginModel.Password" type="password" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Login</button>
+</EditForm>
+
+@code {
+    [SupplyParameterFromForm]
+    public LoginDto loginModel { get; set; } = new();
+    private string? errorMessage;
+    private HttpContext HttpContext => HttpContextAccessor.HttpContext;
+
+    private async Task HandleLogin()
+    {
+        // try
+        // {
+        var response = await _httpClient.PostAsJsonAsync("/api/systemuseraccounts/login", loginModel);
+
+        if (response.IsSuccessStatusCode)
+        {
+
+            var tokenString = await response.Content.ReadAsStringAsync();
+
+            var tokenHandler = new JwtSecurityTokenHandler();
+            var jwtToken = tokenHandler.ReadToken(tokenString) as JwtSecurityToken;
+
+            if (jwtToken != null)
+            {
+                var userName = jwtToken.Claims.FirstOrDefault(c => c.Type == ClaimTypes.Email).Value;
+                var roleId = jwtToken.Claims.FirstOrDefault(c => c.Type == ClaimTypes.Role)?.Value;
+
+                var claims = new List<Claim>
+                        {
+                            new Claim(ClaimTypes.Name, userName),
+                            new Claim(ClaimTypes.Role, roleId),
+                        };
+                var identity = new ClaimsIdentity(claims, CookieAuthenticationDefaults.AuthenticationScheme);
+
+                await HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, new ClaimsPrincipal(identity));
+
+                HttpContext.Response.Cookies.Append("UserName", userName);
+                HttpContext.Response.Cookies.Append("Role", roleId);
+                HttpContext.Response.Cookies.Append("TokenString", tokenString);
+            }
+
+            // Redirect after login
+            navigationManager.NavigateTo("/customers");
+        }
+        else
+        {
+            errorMessage = "Invalid login attempt.";
+        }
+        // }
+        // catch (Exception ex)
+        // {
+        //     errorMessage = $"Error: {ex.Message}";
+        // }
+    }
+
+    // DTOs
+    public class LoginDto
+    {
+        public string UserName { get; set; } = string.Empty;
+        public string Password { get; set; } = string.Empty;
+    }
+}
